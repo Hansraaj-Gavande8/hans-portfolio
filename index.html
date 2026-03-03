@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maya — Product Designer</title>
+  <meta name="description" content="Maya is a product designer crafting cinematic brand experiences, editorial identities, and bold visual systems that move people." />
+  <meta name="author" content="Maya" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Crimson+Pro:ital,wght@1,300;1,400;1,600&display=swap" rel="stylesheet" />
+
+  <!-- Three.js CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+  <!-- GSAP + ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════ HEADER ═══════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <a href="#" class="logo" aria-label="Maya - Portfolio Home">Maya</a>
+    <nav class="header-nav" aria-label="Main navigation">
+      <a href="#work" class="nav-link">Work</a>
+      <a href="#about" class="nav-link">About</a>
+    </nav>
+    <a href="mailto:maya@design.co" class="cta-pill" id="cta-contact">Get in touch</a>
+  </header>
+
+  <!-- ═══════════════════════════════════ HERO ═══════════════════════════════════ -->
+  <section class="hero" id="hero" aria-label="Hero section">
+
+    <!-- WebGL Canvas fullscreen -->
+    <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+    <!-- Gradient overlay for text legibility -->
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <!-- Grounded bottom editorial layout -->
+    <div class="hero-content">
+
+      <div class="hero-top-badge">
+        <span class="badge-dot" aria-hidden="true"></span>
+        <span>Available for work — 2026</span>
+      </div>
+
+      <div class="hero-bottom">
+        <div class="hero-text-block">
+          <p class="hero-subtitle" aria-label="Introduction">Hey, I'm a</p>
+          <h1 class="hero-title">Product<br/>Designer</h1>
+        </div>
+
+        <div class="hero-services" aria-label="Services offered">
+          <div class="services-label">Selected services</div>
+          <ul class="services-list">
+            <li>Brand Identity</li>
+            <li>Creative Direction</li>
+            <li>Editorial Design</li>
+            <li>Typography</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Scroll indicator -->
+      <div class="scroll-indicator" aria-label="Scroll to explore">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ══════════════════════════════ SELECTED WORK ══════════════════════════════ -->
+  <section class="work-section" id="work" aria-labelledby="work-heading">
+
+    <div class="work-header">
+      <div class="work-label">Selected Work</div>
+      <h2 class="work-heading" id="work-heading">Crafted with<br/><em>intention</em></h2>
+      <a href="#" class="view-all-link">View all projects →</a>
+    </div>
+
+    <div class="work-grid" id="work-grid" role="list">
+
+      <article class="project-card" role="listitem" data-index="0" id="project-transcendence">
+        <a href="#" class="card-link" aria-label="View Transcendence project">
+          <div class="card-image-wrap">
+            <img
+              src="assets/images/transcendence.png"
+              alt="Transcendence — Creative Direction project"
+              class="card-img"
+              loading="lazy"
+            />
+            <div class="card-overlay-text">
+              <span class="card-year">2025</span>
+              <span class="card-view">View →</span>
+            </div>
+          </div>
+          <div class="card-meta">
+            <div class="card-meta-left">
+              <h3 class="card-title">Transcendence</h3>
+              <p class="card-category">Creative Direction</p>
+            </div>
+            <div class="card-number">01</div>
+          </div>
+        </a>
+      </article>
+
+      <article class="project-card" role="listitem" data-index="1" id="project-notice-everything">
+        <a href="#" class="card-link" aria-label="View Notice Everything project">
+          <div class="card-image-wrap">
+            <img
+              src="assets/images/notice_everything.png"
+              alt="Notice Everything — Brand Identity project"
+              class="card-img"
+              loading="lazy"
+            />
+            <div class="card-overlay-text">
+              <span class="card-year">2025</span>
+              <span class="card-view">View →</span>
+            </div>
+          </div>
+          <div class="card-meta">
+            <div class="card-meta-left">
+              <h3 class="card-title">Notice Everything</h3>
+              <p class="card-category">Brand Identity</p>
+            </div>
+            <div class="card-number">02</div>
+          </div>
+        </a>
+      </article>
+
+      <article class="project-card" role="listitem" data-index="2" id="project-saint-petersburg">
+        <a href="#" class="card-link" aria-label="View Saint Petersburg project">
+          <div class="card-image-wrap">
+            <img
+              src="assets/images/saint_petersburg.png"
+              alt="Saint Petersburg — Editorial Design project"
+              class="card-img"
+              loading="lazy"
+            />
+            <div class="card-overlay-text">
+              <span class="card-year">2024</span>
+              <span class="card-view">View →</span>
+            </div>
+          </div>
+          <div class="card-meta">
+            <div class="card-meta-left">
+              <h3 class="card-title">Saint Petersburg</h3>
+              <p class="card-category">Editorial Design</p>
+            </div>
+            <div class="card-number">03</div>
+          </div>
+        </a>
+      </article>
+
+      <article class="project-card" role="listitem" data-index="3" id="project-bridging-gap">
+        <a href="#" class="card-link" aria-label="View Bridging the Gap project">
+          <div class="card-image-wrap">
+            <img
+              src="assets/images/bridging_gap.png"
+              alt="Bridging the Gap — Typography project"
+              class="card-img"
+              loading="lazy"
+            />
+            <div class="card-overlay-text">
+              <span class="card-year">2024</span>
+              <span class="card-view">View →</span>
+            </div>
+          </div>
+          <div class="card-meta">
+            <div class="card-meta-left">
+              <h3 class="card-title">Bridging the Gap</h3>
+              <p class="card-category">Typography</p>
+            </div>
+            <div class="card-number">04</div>
+          </div>
+        </a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════ ABOUT ══════════════════════════════════ -->
+  <section class="about-section" id="about" aria-labelledby="about-heading">
+    <div class="about-inner">
+      <div class="about-left">
+        <div class="about-label">About Maya</div>
+        <p class="about-tagline" id="about-heading">Designing visual worlds<br/>that feel <em>inevitable</em>.</p>
+      </div>
+      <div class="about-right">
+        <p class="about-bio">I'm a product designer with a decade of experience shaping how people experience brands, products, and ideas. My practice lives at the intersection of editorial craft and systems thinking — where a well-chosen typeface carries as much weight as a user flow.</p>
+        <p class="about-bio">Based between London and Copenhagen, I collaborate with founders, studios, and cultural institutions to build visual identities that outlast trends.</p>
+        <div class="about-stats">
+          <div class="stat">
+            <span class="stat-num">10+</span>
+            <span class="stat-label">Years experience</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">60+</span>
+            <span class="stat-label">Projects shipped</span>
+          </div>
+          <div class="stat">
+            <span class="stat-num">3</span>
+            <span class="stat-label">Awards</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════ FOOTER ══════════════════════════════════ -->
+  <footer class="site-footer" id="site-footer">
+    <div class="footer-inner">
+      <div class="footer-left">
+        <span class="footer-logo">Maya</span>
+        <span class="footer-copy">© 2026 All rights reserved</span>
+      </div>
+      <div class="footer-right">
+        <a href="mailto:maya@design.co" class="footer-email">maya@design.co</a>
+        <div class="footer-socials">
+          <a href="#" aria-label="Twitter">Tw.</a>
+          <a href="#" aria-label="Instagram">Ig.</a>
+          <a href="#" aria-label="LinkedIn">Li.</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Loading screen -->
+  <div class="loader" id="loader" aria-live="polite" aria-label="Loading portfolio">
+    <div class="loader-inner">
+      <div class="loader-name">Maya</div>
+      <div class="loader-bar-wrap">
+        <div class="loader-bar" id="loader-bar"></div>
+      </div>
+      <div class="loader-percent" id="loader-percent">0%</div>
+    </div>
+  </div>
+
+  <!-- JS Modules -->
+  <script type="module" src="main.js"></script>
+</body>
+</html>
